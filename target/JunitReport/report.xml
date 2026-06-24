@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Cucumber" time="4.404" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-24T16:23:31.037418Z">
-<testcase classname="Login function" name="check login with valid credential" time="4.259">
+<testsuite name="Cucumber" time="2.865" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-24T17:02:18.564477Z">
+<testcase classname="Login function" name="check login with valid credential" time="2.711">
 <system-out><![CDATA[
 When user enter username and password.......................................passed
 Then user click on login button.............................................passed

@@ -17,7 +17,7 @@ public class Hooks {
 		prop = configRead.init_prop();
 		driver = new ChromeDriver();
 		driver.manage().window().maximize();
-		driver.get("https://parabank.parasoft.com/parabank/index.htm");
+		driver.get(prop.getProperty("url"));
 	}
 	@After
 	public void tearDown() {

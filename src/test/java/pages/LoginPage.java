@@ -28,7 +28,7 @@ public class LoginPage {
 	 @FindBy(xpath = "//input[@name = 'password']")
 	 public WebElement passwordTxtBox;
 	 
-	 @FindBy(xpath = "//input[@value= 'Log In']")
+	 @FindBy(xpath = "//button/span[text() = 'Login']")
 	 public WebElement logInBtn;
 	 
 	 
