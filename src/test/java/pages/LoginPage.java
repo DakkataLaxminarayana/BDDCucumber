@@ -1,6 +1,6 @@
 package pages;
 
-import java.time.Duration;
+
 import java.util.List;
 
 import org.openqa.selenium.JavascriptExecutor;
@@ -22,47 +22,14 @@ public class LoginPage {
 		PageFactory.initElements(driver, this);
 	} 
 	
-	 public String actLoginTitle = driver.getTitle();
-	 
-	 @FindBy(xpath = "//li/br[1]/following-sibling :: b[1]")
-	 public WebElement userNameTxt;
-	 
-	 @FindBy(xpath = "//li/br[1]/following-sibling :: b[2]")
-	 public WebElement passwordTxt;
-	 
-	 public String retTxtFrmEle(WebElement ele) {
-		return ele.getText();	 
-	 }
-	
 	 @FindBy(xpath = "//input[@name = 'username']")
 	 public WebElement userNameTxtBox;
 	 
 	 @FindBy(xpath = "//input[@name = 'password']")
 	 public WebElement passwordTxtBox;
 	 
-	 @FindBy(xpath = "//button[@id = 'submit']")
-	 public WebElement submitBtn;
+	 @FindBy(xpath = "//input[@value= 'Log In']")
+	 public WebElement logInBtn;
 	 
-	 public void switchToNewWindow() {
-		 String currentWindow = driver.getWindowHandle();
-		 for( String windowHandle : driver.getWindowHandles()) {
-			 if(!currentWindow.contentEquals(windowHandle)) {
-				 driver.switchTo().window(currentWindow);
-				 break;
-			 }
-		 }
-	 }
-	 
-	 @FindBy(xpath = "//ul//li//a")
-	 public List<WebElement> tabsInDashBoard;
-	 
-	 public void verifyTabs() throws InterruptedException {
-		 for(WebElement ele : tabsInDashBoard) {
-			 Thread.sleep(1000);
-			JavascriptExecutor js = (JavascriptExecutor)driver;
-			js.executeScript("arguments[0].click();", ele);
-			Thread.sleep(1000);
-		 }
-	 }
 	 
 }

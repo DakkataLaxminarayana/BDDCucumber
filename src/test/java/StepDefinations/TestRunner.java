@@ -13,7 +13,7 @@ monochrome = true,
 plugin = {"pretty","junit:target/JunitReport/report.xml",
 		"html:target/HtmlReports/report.html",
 		"json:target/jsonReport/report.json"},
-tags = "@registerUser",
+tags = "@login",
 dryRun = false
 )
 public class TestRunner {

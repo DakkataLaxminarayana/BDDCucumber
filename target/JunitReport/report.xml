@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Cucumber" time="19.381" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-23T13:36:50.344902500Z">
-<testcase classname="Register functionality" name="verify register functionality" time="19.219">
+<testsuite name="Cucumber" time="4.404" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-24T16:23:31.037418Z">
+<testcase classname="Login function" name="check login with valid credential" time="4.259">
 <system-out><![CDATA[
-Given user is on login page of paraBank.....................................passed
-When user click on register link............................................passed
-Then user should signing up section get appear..............................passed
-And user validate that register the user without providing user data........passed
-Then user provide the details of user.......................................passed
-When user click on Register button new user gets created....................passed
+When user enter username and password.......................................passed
+Then user click on login button.............................................passed
 ]]></system-out>
 </testcase>
 </testsuite>
